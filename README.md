@@ -1,19 +1,22 @@
-![Portada profesional con líneas verdes sobre fondo blanco](./portada-profesional.png)
+![Cristofer Lago · Desarrollo de software y soporte TI · Casma, Áncash, Perú](./github-portada-terminal.png)
 
-# Cristofer Lago
+Estudio **Ingeniería de Sistemas e Informática en la UTP**. Desarrollo aplicaciones web y de escritorio, integro servicios y doy soporte a los usuarios y sistemas que los mantienen en marcha.
 
-**Desarrollo de software · Soporte TI**  
-Casma, Áncash, Perú · [LinkedIn](https://www.linkedin.com/in/cristofer-lago-312aa01a4/)
-
-Estudio Ingeniería de Sistemas e Informática en la UTP. Desarrollo aplicaciones web y de escritorio, integro servicios y doy soporte a usuarios.
+**[LinkedIn](https://www.linkedin.com/in/cristofer-lago-312aa01a4/)** · **[Instagram](https://www.instagram.com/overlord0dek/)**
 
 ## Tecnologías
 
-- **Desarrollo:** Java, Spring Boot, React y Java Swing.
-- **Datos e integración:** SQL, APIs REST, Supabase y Firebase.
+![Java, Spring Boot, JavaScript, React, Vite, PostgreSQL, Supabase y Git](https://skillicons.dev/icons?i=java,spring,js,react,vite,postgres,supabase,git&theme=dark&perline=8)
 
-## Experiencia aplicada
+- **Backend y escritorio** · Java, Spring Boot, Java Swing y APIs REST
+- **Frontend** · JavaScript, React, Vite y Tailwind CSS
+- **Datos y herramientas** · PostgreSQL, SQL Server, MySQL, Supabase, Firebase y Git
 
-- Desarrollo de herramientas de inventario y seguimiento de clientes.
-- Integración de sistemas de rastreo GPS y facturación electrónica.
-- Soporte técnico, administración de redes y copias de seguridad.
+## Proyectos y experiencia aplicada
+
+| Proyecto | Mi aporte | Área |
+| --- | --- | --- |
+| **Rastreo de encomiendas** | Desarrollé y mantuve portales de seguimiento e integré GPS para el monitoreo de flota. | Web · GPS |
+| **Herramientas de gestión** | Creé utilidades para controlar inventario y dar seguimiento a clientes. | React · Vite · Supabase / Firebase |
+| **Facturación y respaldos** | Integré servicios de facturación electrónica e implementé copias de seguridad automatizadas. | SUNAT · SQL |
+| **Portal y red educativa** | Administré el portal institucional y las redes, y atendí incidencias de usuarios. | Redes · Soporte TI |
