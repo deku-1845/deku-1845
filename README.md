@@ -1,16 +1,19 @@
-## Hi there 👋
+![Portada profesional con líneas verdes sobre fondo blanco](./portada-profesional.png)
 
-<!--
-**deku-1845/deku-1845** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Cristofer Lago
 
-Here are some ideas to get you started:
+**Desarrollo de software · Soporte TI**  
+Casma, Áncash, Perú · [LinkedIn](https://www.linkedin.com/in/cristofer-lago-312aa01a4/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estudio Ingeniería de Sistemas e Informática en la UTP. Desarrollo aplicaciones web y de escritorio, integro servicios y doy soporte a usuarios.
+
+## Tecnologías
+
+- **Desarrollo:** Java, Spring Boot, React y Java Swing.
+- **Datos e integración:** SQL, APIs REST, Supabase y Firebase.
+
+## Experiencia aplicada
+
+- Desarrollo de herramientas de inventario y seguimiento de clientes.
+- Integración de sistemas de rastreo GPS y facturación electrónica.
+- Soporte técnico, administración de redes y copias de seguridad.
